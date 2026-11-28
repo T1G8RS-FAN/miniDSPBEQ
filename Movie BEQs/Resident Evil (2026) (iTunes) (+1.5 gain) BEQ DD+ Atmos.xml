@@ -802,49 +802,49 @@
     </para>
   </fir>
   <filter name="PEQ_1_1" addr="8280">
-    <freq>21.0</freq>
-    <q>0.9</q>
+    <freq>10.0</freq>
+    <q>0.7</q>
     <boost>5.0</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0002206655149872,-1.9986764387932208,0.9984582907741081,1.9986769896951746,-0.9986784053871409,</dec>
-    <hex>0x3f80073b,0xbfffd4a1,0x3f7f9af6,0x3fffd4a6,0xbf7fa963,</hex>
+    <dec>1.0001350297716542,-1.9991902068871046,0.999055748122518,1.999190331840203,-0.9991906529410738,</dec>
+    <hex>0x3f80046d,0xbfffe577,0x3f7fc21e,0x3fffe578,0xbf7fcaf5,</hex>
   </filter>
   <filter name="PEQ_1_2" addr="8285">
-    <freq>21.0</freq>
+    <freq>22.0</freq>
     <q>0.9</q>
-    <boost>5.0</boost>
+    <boost>4.4</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0002206655149872,-1.9986764387932208,0.9984582907741081,1.9986769896951746,-0.9986784053871409,</dec>
-    <hex>0x3f80073b,0xbfffd4a1,0x3f7f9af6,0x3fffd4a6,0xbf7fa963,</hex>
+    <dec>1.000203277040086,-1.998589277415405,0.9983886694248277,1.998589807809476,-0.9985914160708432,</dec>
+    <hex>0x3f8006a9,0xbfffd1c6,0x3f7f9666,0x3fffd1ca,0xbf7fa3b0,</hex>
   </filter>
   <filter name="PEQ_1_3" addr="8290">
-    <freq>21.0</freq>
+    <freq>22.0</freq>
     <q>0.9</q>
-    <boost>5.0</boost>
+    <boost>4.4</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0002206655149872,-1.9986764387932208,0.9984582907741081,1.9986769896951746,-0.9986784053871409,</dec>
-    <hex>0x3f80073b,0xbfffd4a1,0x3f7f9af6,0x3fffd4a6,0xbf7fa963,</hex>
+    <dec>1.000203277040086,-1.998589277415405,0.9983886694248277,1.998589807809476,-0.9985914160708432,</dec>
+    <hex>0x3f8006a9,0xbfffd1c6,0x3f7f9666,0x3fffd1ca,0xbf7fa3b0,</hex>
   </filter>
   <filter name="PEQ_1_4" addr="8295">
-    <freq>51.0</freq>
+    <freq>22.0</freq>
     <q>0.9</q>
-    <boost>0.6</boost>
-    <type>PK</type>
+    <boost>4.4</boost>
+    <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0001278943810656,-1.9964123785387808,0.9962956060810567,1.9964123785387808,-0.9964235004621227,</dec>
-    <hex>0x3f800431,0xbfff8a71,0x3f7f0d3b,0x3fff8a71,0xbf7f159c,</hex>
+    <dec>1.000203277040086,-1.998589277415405,0.9983886694248277,1.998589807809476,-0.9985914160708432,</dec>
+    <hex>0x3f8006a9,0xbfffd1c6,0x3f7f9666,0x3fffd1ca,0xbf7fa3b0,</hex>
   </filter>
   <filter name="PEQ_1_5" addr="8300">
-    <freq>1000</freq>
-    <q>0.7</q>
-    <boost>0</boost>
+    <freq>51.0</freq>
+    <q>0.9</q>
+    <boost>0.5</boost>
     <type>PK</type>
-    <bypass>1</bypass>
-    <dec>1.0,0.0,0.0,-0.0,-0.0,</dec>
-    <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
+    <bypass>0</bypass>
+    <dec>1.0001065710765646,-1.996391768431846,0.9962963191638049,1.996391768431846,-0.9964028902403698,</dec>
+    <hex>0x3f80037e,0xbfff89c4,0x3f7f0d47,0x3fff89c4,0xbf7f1443,</hex>
   </filter>
   <filter name="PEQ_1_6" addr="8305">
     <freq>1000</freq>
@@ -892,49 +892,49 @@
     <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
   </filter>
   <filter name="PEQ_2_1" addr="8330">
-    <freq>21.0</freq>
-    <q>0.9</q>
+    <freq>10.0</freq>
+    <q>0.7</q>
     <boost>5.0</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0002206655149872,-1.9986764387932208,0.9984582907741081,1.9986769896951746,-0.9986784053871409,</dec>
-    <hex>0x3f80073b,0xbfffd4a1,0x3f7f9af6,0x3fffd4a6,0xbf7fa963,</hex>
+    <dec>1.0001350297716542,-1.9991902068871046,0.999055748122518,1.999190331840203,-0.9991906529410738,</dec>
+    <hex>0x3f80046d,0xbfffe577,0x3f7fc21e,0x3fffe578,0xbf7fcaf5,</hex>
   </filter>
   <filter name="PEQ_2_2" addr="8335">
-    <freq>21.0</freq>
+    <freq>22.0</freq>
     <q>0.9</q>
-    <boost>5.0</boost>
+    <boost>4.4</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0002206655149872,-1.9986764387932208,0.9984582907741081,1.9986769896951746,-0.9986784053871409,</dec>
-    <hex>0x3f80073b,0xbfffd4a1,0x3f7f9af6,0x3fffd4a6,0xbf7fa963,</hex>
+    <dec>1.000203277040086,-1.998589277415405,0.9983886694248277,1.998589807809476,-0.9985914160708432,</dec>
+    <hex>0x3f8006a9,0xbfffd1c6,0x3f7f9666,0x3fffd1ca,0xbf7fa3b0,</hex>
   </filter>
   <filter name="PEQ_2_3" addr="8340">
-    <freq>21.0</freq>
+    <freq>22.0</freq>
     <q>0.9</q>
-    <boost>5.0</boost>
+    <boost>4.4</boost>
     <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0002206655149872,-1.9986764387932208,0.9984582907741081,1.9986769896951746,-0.9986784053871409,</dec>
-    <hex>0x3f80073b,0xbfffd4a1,0x3f7f9af6,0x3fffd4a6,0xbf7fa963,</hex>
+    <dec>1.000203277040086,-1.998589277415405,0.9983886694248277,1.998589807809476,-0.9985914160708432,</dec>
+    <hex>0x3f8006a9,0xbfffd1c6,0x3f7f9666,0x3fffd1ca,0xbf7fa3b0,</hex>
   </filter>
   <filter name="PEQ_2_4" addr="8345">
-    <freq>51.0</freq>
+    <freq>22.0</freq>
     <q>0.9</q>
-    <boost>0.6</boost>
-    <type>PK</type>
+    <boost>4.4</boost>
+    <type>SL</type>
     <bypass>0</bypass>
-    <dec>1.0001278943810656,-1.9964123785387808,0.9962956060810567,1.9964123785387808,-0.9964235004621227,</dec>
-    <hex>0x3f800431,0xbfff8a71,0x3f7f0d3b,0x3fff8a71,0xbf7f159c,</hex>
+    <dec>1.000203277040086,-1.998589277415405,0.9983886694248277,1.998589807809476,-0.9985914160708432,</dec>
+    <hex>0x3f8006a9,0xbfffd1c6,0x3f7f9666,0x3fffd1ca,0xbf7fa3b0,</hex>
   </filter>
   <filter name="PEQ_2_5" addr="8350">
-    <freq>1000</freq>
-    <q>0.7</q>
-    <boost>0</boost>
+    <freq>51.0</freq>
+    <q>0.9</q>
+    <boost>0.5</boost>
     <type>PK</type>
-    <bypass>1</bypass>
-    <dec>1.0,0.0,0.0,-0.0,-0.0,</dec>
-    <hex>0x3f800000,0x00000000,0x00000000,0x80000000,0x80000000,</hex>
+    <bypass>0</bypass>
+    <dec>1.0001065710765646,-1.996391768431846,0.9962963191638049,1.996391768431846,-0.9964028902403698,</dec>
+    <hex>0x3f80037e,0xbfff89c4,0x3f7f0d47,0x3fff89c4,0xbf7f1443,</hex>
   </filter>
   <filter name="PEQ_2_6" addr="8355">
     <freq>1000</freq>
